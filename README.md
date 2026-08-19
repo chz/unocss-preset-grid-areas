@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Grid Areas Preset for UnoCSS</h1>
 <p align="center">
   A plugin to provide UnoCSS CSS utilities for named grid areas.
@@ -29,7 +31,7 @@ Import plugin in your unocss.config.(js|ts) file, and define your template areas
 
 ```js
 // unocss.config.(js|ts)
-import { defineConfig } from 'unocss'
+import { defineConfig, presetUno } from 'unocss'
 import { presetGridAreas } from 'unocss-preset-grid-areas'
 
 export default defineConfig({
@@ -116,4 +118,3 @@ export interface GridOptions {
 ## Arbitrary Values
 
 Currently partial supported. But PR welcome :)
-
